@@ -10,8 +10,11 @@ import { ClubNews } from "@/components/home/ClubNews";
 import styles from "./home.module.css";
 
 export const metadata: Metadata = {
-  title: "Queen's High Performance Computing Club",
-  description: "QHPC is Queen's University's student club for Linux, clusters, benchmarking, workshops and hands-on high-performance computing.",
+  title: {
+    absolute: "Queen's High Performance Computing Club (QHPC) | Queen's University",
+  },
+  description:
+    "The official website of Queen's High Performance Computing Club (QHPC). Explore student-led supercomputing projects, Linux workshops, HPC research and competitions at Queen's University.",
   alternates: { canonical: "/" },
 };
 
